@@ -8,15 +8,15 @@ https://noopurphalak.com
 <!--START_SECTION:waka-->
 
 ```python
-From: 25 November 2026 - To: 25 December 2026
+From: 26 November 2026 - To: 26 December 2026
 
-Total Time: 58 hrs 49 mins
+Total Time: 55 hrs 48 mins
 
-Other        58 hrs 5 mins         ████████████▒░░░░░░░░░░░░   49.69 %
-Python       35 hrs 23 mins        ███████▓░░░░░░░░░░░░░░░░░   30.27 %
-Markdown     11 hrs 55 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.19 %
-Bash         7 hrs 14 mins         █▓░░░░░░░░░░░░░░░░░░░░░░░   06.20 %
-JSON         1 hr 7 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.97 %
+Other        55 hrs 18 mins        ████████████▒░░░░░░░░░░░░   49.77 %
+Python       32 hrs 35 mins        ███████▒░░░░░░░░░░░░░░░░░   29.33 %
+Markdown     11 hrs 52 mins        ██▓░░░░░░░░░░░░░░░░░░░░░░   10.69 %
+Bash         7 hrs 5 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.38 %
+JSON         1 hr 7 mins           ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.02 %
 ```
 
 <!--END_SECTION:waka-->
